@@ -141,8 +141,7 @@ flowchart LR
 | [技术架构](docs/architecture.md) | 技术栈与部署形态 |
 | [应用场景](docs/scenarios.md) | 典型业务场景 |
 | [常见问题](docs/faq.md) | FAQ |
-| [SEO 关键词](keywords.md) | 检索与 Topics 参考 |
-| [GitHub 展示方案](GITHUB_SHOWCASE.md) | 营销仓库发布指引 |
+
 
 ---
 
